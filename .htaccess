@@ -1,0 +1,9 @@
+Options -Indexes
+DirectoryIndex default.php index.php
+
+RewriteEngine On
+RewriteRule ^\.well-known/openid-configuration$ .well-known/openid-configuration.php [L]
+
+<FilesMatch "^(schema\.sql|\.env(\..*)?|config\.php)$">
+    Require all denied
+</FilesMatch>
